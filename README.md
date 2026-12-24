@@ -24,5 +24,6 @@ Simply find the file containing the snippet you need, open it, copy the code, an
 - `wordpress-allow-svg-uploads.php` - allow SVG uploads in the media library.
 - `wordpress-hide-version-number.php` - hide the WordPress version number.
 - `wordpress-hide-admin-bar-non-admins.php` - hide the admin bar for subscribers and customers, keep it for admins.
+- `woocommerce-disable-cod-above-amount.php` - hide Cash on Delivery above a cart total, so high-value orders are prepaid and refused parcels drop.
 
 Maintained by [Hussain Web Solutions](https://hussain-web-solutions.vercel.app/).

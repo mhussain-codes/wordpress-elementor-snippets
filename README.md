@@ -25,5 +25,6 @@ Simply find the file containing the snippet you need, open it, copy the code, an
 - `wordpress-hide-version-number.php` - hide the WordPress version number.
 - `wordpress-hide-admin-bar-non-admins.php` - hide the admin bar for subscribers and customers, keep it for admins.
 - `woocommerce-disable-cod-above-amount.php` - hide Cash on Delivery above a cart total, so high-value orders are prepaid and refused parcels drop.
+- `woocommerce-validate-pakistani-mobile-checkout.php` - validate the billing phone as a Pakistani mobile number at checkout, so fake or incomplete numbers do not become refused COD parcels.
 
 Maintained by [Hussain Web Solutions](https://hussain-web-solutions.vercel.app/).
